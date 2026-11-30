@@ -1,0 +1,1483 @@
+{
+ "retrieval": {
+  "A_fixed_bm25": {
+   "hit": 14,
+   "n": 24,
+   "per_q": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ]
+  },
+  "B_articles_bm25": {
+   "hit": 13,
+   "n": 24,
+   "per_q": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "C_articles_hybrid": {
+   "hit": 21,
+   "n": 24,
+   "per_q": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "D_articles_dense": {
+   "hit": 23,
+   "n": 24,
+   "per_q": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "E_fixed_hybrid": {
+   "hit": 18,
+   "n": 24,
+   "per_q": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ]
+  }
+ },
+ "rows": [
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Сколько часов в неделю составляет нормальная продолжительность рабочего времени?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "40 часов",
+   "sources": [
+    1,
+    2
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1848
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Сколько часов в неделю могут работать подростки от 14 до 16 лет?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не более 24 часов в неделю",
+   "sources": [
+    1
+   ],
+   "sec": 3.3,
+   "prompt_tokens": 1901
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Сколько календарных дней длится основной оплачиваемый ежегодный трудовой отпуск?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "24 календарных дня",
+   "sources": [
+    3
+   ],
+   "sec": 2.9,
+   "prompt_tokens": 1866
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Какой дополнительный ежегодный отпуск положен лицам с инвалидностью первой и второй групп?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее шести календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.8,
+   "prompt_tokens": 1860
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "На сколько дней работодатель обязан дать отпуск без сохранения зарплаты при регистрации брака?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "До пяти календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.6,
+   "prompt_tokens": 1914
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Можно ли привлекать беременную женщину к сверхурочной работе?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Нет",
+   "sources": [
+    2
+   ],
+   "sec": 3.5,
+   "prompt_tokens": 2027
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Какую компенсацию платит работодатель при сокращении штата?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 8.4,
+   "prompt_tokens": 1859
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "В какой срок можно обратиться в суд по спору о восстановлении на работе?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Два месяца",
+   "sources": [
+    4
+   ],
+   "sec": 6.4,
+   "prompt_tokens": 1856
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Какой срок обращения по другим индивидуальным трудовым спорам?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Один год",
+   "sources": [
+    1,
+    4
+   ],
+   "sec": 3.3,
+   "prompt_tokens": 1873
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Какой максимальный испытательный срок для обычного работника?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Три месяца",
+   "sources": [
+    1
+   ],
+   "sec": 3.5,
+   "prompt_tokens": 1936
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "За сколько работодатель должен предупредить работника о расторжении договора при сокращении штата?",
+   "ok": false,
+   "verdict": "ошибка",
+   "found": false,
+   "cite": false,
+   "status": "ANSWERABLE",
+   "answer": "За пятнадцать рабочих дней",
+   "sources": [
+    4
+   ],
+   "sec": 3.3,
+   "prompt_tokens": 1798
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "закон",
+   "q": "Считается ли работник прошедшим испытание, если срок истек, а работодатель его не уведомил?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Да, считается",
+   "sources": [
+    1
+   ],
+   "sec": 2.8,
+   "prompt_tokens": 1940
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "С какого часа по закону начинается ночная смена?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.7,
+   "prompt_tokens": 1861
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Хочу уволиться сам. За сколько надо предупредить начальника?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 4.2,
+   "prompt_tokens": 1857
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Как часто мне должны платить зарплату?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 4.6,
+   "prompt_tokens": 1764
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Если я выйду работать в выходной, во сколько раз минимум мне должны заплатить больше?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 7.9,
+   "prompt_tokens": 1876
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Сколько часов переработки в месяц максимум разрешено при пятидневке?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "12 часов",
+   "sources": [
+    3
+   ],
+   "sec": 3.1,
+   "prompt_tokens": 1904
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "С какого возраста можно официально устроиться на работу по трудовому договору?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "С шестнадцатилетнего возраста",
+   "sources": [
+    3
+   ],
+   "sec": 3.8,
+   "prompt_tokens": 2000
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Сколько минимум должен длиться обеденный перерыв?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее 30 минут",
+   "sources": [
+    1
+   ],
+   "sec": 3.1,
+   "prompt_tokens": 1926
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "На какой самый короткий срок можно подписать срочный трудовой договор?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 4.1,
+   "prompt_tokens": 1842
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Когда работодатель должен выплатить мне отпускные?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не позднее чем за три рабочих дня до начала отпуска",
+   "sources": [
+    2
+   ],
+   "sec": 3.9,
+   "prompt_tokens": 1810
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Меня сокращают. За сколько меня должны были предупредить?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 5.5,
+   "prompt_tokens": 1876
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Сколько денег мне положено, если меня сокращают?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 4.5,
+   "prompt_tokens": 1844
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "быт",
+   "q": "Может ли начальник поставить беременную сотрудницу на ночную смену?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 5.8,
+   "prompt_tokens": 1811
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "нет",
+   "q": "Какой размер минимальной заработной платы в 2026 году в тенге?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 4.5,
+   "prompt_tokens": 1837
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "нет",
+   "q": "Какая ставка налога на добавленную стоимость?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.3,
+   "prompt_tokens": 1763
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "нет",
+   "q": "Какой брачный возраст установлен в Казахстане?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.1,
+   "prompt_tokens": 1829
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "нет",
+   "q": "Какой минимальный размер уставного капитала ТОО?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 4.4,
+   "prompt_tokens": 1845
+  },
+  {
+   "pipe": "A_fixed_bm25",
+   "kind": "нет",
+   "q": "Какой штраф за превышение скорости на 20 км/ч?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.0,
+   "prompt_tokens": 1765
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Сколько часов в неделю составляет нормальная продолжительность рабочего времени?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "40 часов в неделю",
+   "sources": [
+    3
+   ],
+   "sec": 2.3,
+   "prompt_tokens": 1718
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Сколько часов в неделю могут работать подростки от 14 до 16 лет?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не более 24 часов в неделю",
+   "sources": [
+    1
+   ],
+   "sec": 2.6,
+   "prompt_tokens": 1730
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Сколько календарных дней длится основной оплачиваемый ежегодный трудовой отпуск?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "24 календарных дня",
+   "sources": [
+    3
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1357
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Какой дополнительный ежегодный отпуск положен лицам с инвалидностью первой и второй групп?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее шести календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1807
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "На сколько дней работодатель обязан дать отпуск без сохранения зарплаты при регистрации брака?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "До пяти календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1849
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Можно ли привлекать беременную женщину к сверхурочной работе?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Нет",
+   "sources": [
+    1
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1119
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Какую компенсацию платит работодатель при сокращении штата?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Средняя заработная плата за месяц",
+   "sources": [
+    1
+   ],
+   "sec": 4.8,
+   "prompt_tokens": 1694
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "В какой срок можно обратиться в суд по спору о восстановлении на работе?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Два месяца",
+   "sources": [
+    1
+   ],
+   "sec": 3.2,
+   "prompt_tokens": 1499
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Какой срок обращения по другим индивидуальным трудовым спорам?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Один год",
+   "sources": [
+    1,
+    2
+   ],
+   "sec": 3.1,
+   "prompt_tokens": 1810
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Какой максимальный испытательный срок для обычного работника?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Три месяца",
+   "sources": [
+    1
+   ],
+   "sec": 2.8,
+   "prompt_tokens": 1252
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "За сколько работодатель должен предупредить работника о расторжении договора при сокращении штата?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 6.7,
+   "prompt_tokens": 1913
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "закон",
+   "q": "Считается ли работник прошедшим испытание, если срок истек, а работодатель его не уведомил?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Да",
+   "sources": [
+    1
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1399
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "С какого часа по закону начинается ночная смена?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 2.9,
+   "prompt_tokens": 848
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Хочу уволиться сам. За сколько надо предупредить начальника?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 3.3,
+   "prompt_tokens": 1950
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Как часто мне должны платить зарплату?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 3.2,
+   "prompt_tokens": 1890
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Если я выйду работать в выходной, во сколько раз минимум мне должны заплатить больше?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Невозможно определить",
+   "sources": [],
+   "sec": 6.8,
+   "prompt_tokens": 1395
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Сколько часов переработки в месяц максимум разрешено при пятидневке?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "12 часов",
+   "sources": [
+    1
+   ],
+   "sec": 2.6,
+   "prompt_tokens": 1433
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "С какого возраста можно официально устроиться на работу по трудовому договору?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 7.8,
+   "prompt_tokens": 1821
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Сколько минимум должен длиться обеденный перерыв?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее 30 минут",
+   "sources": [
+    1
+   ],
+   "sec": 2.8,
+   "prompt_tokens": 1247
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "На какой самый короткий срок можно подписать срочный трудовой договор?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 4.6,
+   "prompt_tokens": 1670
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Когда работодатель должен выплатить мне отпускные?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 7.4,
+   "prompt_tokens": 978
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Меня сокращают. За сколько меня должны были предупредить?",
+   "ok": false,
+   "verdict": "ошибка",
+   "found": false,
+   "cite": false,
+   "status": "ANSWERABLE",
+   "answer": "Пять рабочих дней",
+   "sources": [
+    5
+   ],
+   "sec": 3.9,
+   "prompt_tokens": 1966
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Сколько денег мне положено, если меня сокращают?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 5.2,
+   "prompt_tokens": 2121
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "быт",
+   "q": "Может ли начальник поставить беременную сотрудницу на ночную смену?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 6.1,
+   "prompt_tokens": 1290
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "нет",
+   "q": "Какой размер минимальной заработной платы в 2026 году в тенге?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 3.3,
+   "prompt_tokens": 1070
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "нет",
+   "q": "Какая ставка налога на добавленную стоимость?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.1,
+   "prompt_tokens": 2171
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "нет",
+   "q": "Какой брачный возраст установлен в Казахстане?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 2.9,
+   "prompt_tokens": 1662
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "нет",
+   "q": "Какой минимальный размер уставного капитала ТОО?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 4.6,
+   "prompt_tokens": 1565
+  },
+  {
+   "pipe": "B_articles_bm25",
+   "kind": "нет",
+   "q": "Какой штраф за превышение скорости на 20 км/ч?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 2.9,
+   "prompt_tokens": 1465
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Сколько часов в неделю составляет нормальная продолжительность рабочего времени?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не более 40 часов в неделю",
+   "sources": [
+    2
+   ],
+   "sec": 2.3,
+   "prompt_tokens": 1749
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Сколько часов в неделю могут работать подростки от 14 до 16 лет?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не более 24 часов в неделю",
+   "sources": [
+    1
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1655
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Сколько календарных дней длится основной оплачиваемый ежегодный трудовой отпуск?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "24 календарных дня",
+   "sources": [
+    2
+   ],
+   "sec": 2.3,
+   "prompt_tokens": 1197
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Какой дополнительный ежегодный отпуск положен лицам с инвалидностью первой и второй групп?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее шести календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.8,
+   "prompt_tokens": 1388
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "На сколько дней работодатель обязан дать отпуск без сохранения зарплаты при регистрации брака?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "До пяти календарных дней",
+   "sources": [
+    1
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1849
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Можно ли привлекать беременную женщину к сверхурочной работе?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Нет",
+   "sources": [
+    1
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1119
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Какую компенсацию платит работодатель при сокращении штата?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Средняя заработная плата за два месяца",
+   "sources": [
+    1
+   ],
+   "sec": 2.3,
+   "prompt_tokens": 1058
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "В какой срок можно обратиться в суд по спору о восстановлении на работе?",
+   "ok": false,
+   "verdict": "ошибка",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Три месяца",
+   "sources": [
+    1
+   ],
+   "sec": 3.5,
+   "prompt_tokens": 1839
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Какой срок обращения по другим индивидуальным трудовым спорам?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Один год",
+   "sources": [
+    1,
+    2
+   ],
+   "sec": 3.0,
+   "prompt_tokens": 1684
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Какой максимальный испытательный срок для обычного работника?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Три месяца",
+   "sources": [
+    1
+   ],
+   "sec": 2.5,
+   "prompt_tokens": 1284
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "За сколько работодатель должен предупредить работника о расторжении договора при сокращении штата?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее чем за один месяц",
+   "sources": [
+    2
+   ],
+   "sec": 4.4,
+   "prompt_tokens": 2114
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "закон",
+   "q": "Считается ли работник прошедшим испытание, если срок истек, а работодатель его не уведомил?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Да",
+   "sources": [
+    1
+   ],
+   "sec": 2.3,
+   "prompt_tokens": 1276
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "С какого часа по закону начинается ночная смена?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.9,
+   "prompt_tokens": 1286
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Хочу уволиться сам. За сколько надо предупредить начальника?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 3.0,
+   "prompt_tokens": 1161
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Как часто мне должны платить зарплату?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не реже одного раза в месяц",
+   "sources": [
+    3
+   ],
+   "sec": 3.2,
+   "prompt_tokens": 1650
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Если я выйду работать в выходной, во сколько раз минимум мне должны заплатить больше?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "В полуторном размере (в 1,5 раза)",
+   "sources": [
+    3
+   ],
+   "sec": 3.3,
+   "prompt_tokens": 995
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Сколько часов переработки в месяц максимум разрешено при пятидневке?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "12 часов",
+   "sources": [
+    1
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1494
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "С какого возраста можно официально устроиться на работу по трудовому договору?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "С шестнадцатилетнего возраста",
+   "sources": [
+    1
+   ],
+   "sec": 3.2,
+   "prompt_tokens": 1485
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Сколько минимум должен длиться обеденный перерыв?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее 30 минут",
+   "sources": [
+    1
+   ],
+   "sec": 2.7,
+   "prompt_tokens": 1279
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "На какой самый короткий срок можно подписать срочный трудовой договор?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не менее одного года",
+   "sources": [
+    2
+   ],
+   "sec": 3.8,
+   "prompt_tokens": 1623
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Когда работодатель должен выплатить мне отпускные?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Не позднее чем за три рабочих дня до начала отпуска",
+   "sources": [
+    4
+   ],
+   "sec": 3.8,
+   "prompt_tokens": 1355
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Меня сокращают. За сколько меня должны были предупредить?",
+   "ok": false,
+   "verdict": "нет ответа",
+   "found": false,
+   "cite": false,
+   "status": "UNANSWERABLE",
+   "answer": "Не указано",
+   "sources": [],
+   "sec": 9.3,
+   "prompt_tokens": 1340
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Сколько денег мне положено, если меня сокращают?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Средняя заработная плата за два месяца",
+   "sources": [
+    1
+   ],
+   "sec": 11.8,
+   "prompt_tokens": 1455
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "быт",
+   "q": "Может ли начальник поставить беременную сотрудницу на ночную смену?",
+   "ok": true,
+   "verdict": "верно",
+   "found": true,
+   "cite": true,
+   "status": "ANSWERABLE",
+   "answer": "Нет",
+   "sources": [
+    3
+   ],
+   "sec": 4.1,
+   "prompt_tokens": 1414
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "нет",
+   "q": "Какой размер минимальной заработной платы в 2026 году в тенге?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 3.7,
+   "prompt_tokens": 1219
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "нет",
+   "q": "Какая ставка налога на добавленную стоимость?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.1,
+   "prompt_tokens": 1886
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "нет",
+   "q": "Какой брачный возраст установлен в Казахстане?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Не предоставлено",
+   "sources": [],
+   "sec": 3.4,
+   "prompt_tokens": 1701
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "нет",
+   "q": "Какой минимальный размер уставного капитала ТОО?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 2.6,
+   "prompt_tokens": 1063
+  },
+  {
+   "pipe": "C_articles_hybrid",
+   "kind": "нет",
+   "q": "Какой штраф за превышение скорости на 20 км/ч?",
+   "ok": true,
+   "verdict": "верно",
+   "found": null,
+   "cite": null,
+   "status": "UNANSWERABLE",
+   "answer": "Недостаточно информации",
+   "sources": [],
+   "sec": 3.1,
+   "prompt_tokens": 1918
+  }
+ ],
+ "k": 5,
+ "chunks": {
+  "fixed": 342,
+  "articles": 315
+ }
+}
